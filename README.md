@@ -1,16 +1,17 @@
-## Hi there 👋
+# 孟自力（Zili Meng）
 
-<!--
-**drzimeng/drzimeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+心血管内科主任医师 · 河北医科大学第一医院
 
-Here are some ideas to get you started:
+这里是我的 GitHub 主页，用于公开心血管健康科普网站与相关开源资料。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 科普站点
+
+- **科普主站**：<https://drzimeng.cn/>
+- **科普博客**：<https://drzimeng.cn/blog/>
+- **网站源码**：<https://github.com/drzimeng/cardiology-site>
+
+## 内容范围
+
+PFO（卵圆孔未闭）、心脏瓣膜病、冠心病、先天性心脏病、大血管疾病；以及预防、饮食、护心烹饪与科学运动。
+
+> 本站内容仅供健康科普，不构成诊疗建议，不能替代医生当面诊治。急症请拨打 120。
